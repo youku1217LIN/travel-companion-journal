@@ -66,11 +66,14 @@
 
 ## 授權與商業合作
 
+**商業合作・授權洽詢**　請來信 [yr.panay@gmail.com](mailto:yr.panay@gmail.com)，簡述預計使用的情境與合作需求即可。
+
 本版程式碼與隨附說明文件採用 [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)。下列說明方便判斷常見情境，完整適用範圍以正式條款為準。
 
 - **個人與親友使用**　可依條款免費自架、修改及分享。請用自己的空白試算表，分享程式時不要附上旅伴資料、邀請碼或部署網址。
 - **分享原版或修改版**　散布任何部分時，請附授權全文或上方的正式條款網址，並保留 [LICENSE](LICENSE) 中以 `Required Notice:` 開頭的聲明。最簡單的方式是將該檔案一併提供給收件人。
-- **商業合作**　若要用於旅行社付費行程、向客戶收費代架、轉售或訂閱服務等超出條款允許範圍的用途，請先另行取得授權。可在 [GitHub Issues](https://github.com/youku1217LIN/travel-companion-journal/issues) 提出合作洽詢，簡述用途即可。討論區公開，請勿留下個資或客戶資料。
+- **商業使用**　若要用於旅行社付費行程、向客戶收費代架、轉售或訂閱服務等超出條款允許範圍的用途，請先另行取得授權。
+- **技術問題**　可在 [GitHub Issues](https://github.com/youku1217LIN/travel-companion-journal/issues) 提問。討論區公開，請勿留下個資或客戶資料。
 - **插畫與外部內容**　內嵌插畫、外部服務及連結內容不在程式碼授權範圍內。另行散布時請替換插畫或取得所需許可。
 
 **版本說明**　自此次授權更新起，本版依上述非商業條款提供。[舊版 d4a487c 的 MIT 授權](https://github.com/youku1217LIN/travel-companion-journal/blob/d4a487c62fadb51ddc49bf157ed83f9f78f9a60f/LICENSE) 仍適用於該版本已授權的內容。新條款不會撤回既有權利。
