@@ -4,6 +4,10 @@
 
 [手機試玩](https://youku1217lin.github.io/travel-companion-journal/) · [回饋體驗](https://docs.google.com/forms/d/e/1FAIpQLSdCpbzDhRQNGAHpJzSFonDCOWBYboRI2nd41yUP9m7zUpA3TA/viewform)
 
+> **非商業用途免費，商業合作請先洽談。** 歡迎用來規劃親友旅行、學習程式或改成自己的手帳。下載及分享前請先閱讀 [本版授權](LICENSE)。
+
+[下載目前版本 ZIP](https://github.com/youku1217LIN/travel-companion-journal/archive/refs/heads/main.zip) · [授權與商業合作](#授權與商業合作)
+
 ## 先試玩
 
 點選一位虛構旅伴，新增一筆行程、把心願放進行程、試著分一筆晚餐費。再切換家長和小旅伴，觀察能操作的項目有什麼不同。體驗版在瀏覽器模擬同步、匯率和補發信件，重新整理會重置。請勿填真實訂單、信箱或私密資料。回饋按鈕會開啟獨立 Google 表單，送出前請移除個資。
@@ -60,5 +64,14 @@
 
 [Google 網頁應用程式部署指南](https://developers.google.com/apps-script/guides/web) · [前後端通訊指南](https://developers.google.com/apps-script/guides/html/communication)
 
-程式碼採 [MIT 授權](LICENSE)。外部服務、連結內容與內嵌插畫不在程式碼授權範圍內。另行散布時請替換插畫或取得所需許可。
+## 授權與商業合作
+
+本版程式碼與隨附說明文件採用 [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)。下列說明方便判斷常見情境，完整適用範圍以正式條款為準。
+
+- **個人與親友使用**　可依條款免費自架、修改及分享。請用自己的空白試算表，分享程式時不要附上旅伴資料、邀請碼或部署網址。
+- **分享原版或修改版**　散布任何部分時，請附授權全文或上方的正式條款網址，並保留 [LICENSE](LICENSE) 中以 `Required Notice:` 開頭的聲明。最簡單的方式是將該檔案一併提供給收件人。
+- **商業合作**　若要用於旅行社付費行程、向客戶收費代架、轉售或訂閱服務等超出條款允許範圍的用途，請先另行取得授權。可在 [GitHub Issues](https://github.com/youku1217LIN/travel-companion-journal/issues) 提出合作洽詢，簡述用途即可。討論區公開，請勿留下個資或客戶資料。
+- **插畫與外部內容**　內嵌插畫、外部服務及連結內容不在程式碼授權範圍內。另行散布時請替換插畫或取得所需許可。
+
+**版本說明**　自此次授權更新起，本版依上述非商業條款提供。[舊版 d4a487c 的 MIT 授權](https://github.com/youku1217LIN/travel-companion-journal/blob/d4a487c62fadb51ddc49bf157ed83f9f78f9a60f/LICENSE) 仍適用於該版本已授權的內容。新條款不會撤回既有權利。
 

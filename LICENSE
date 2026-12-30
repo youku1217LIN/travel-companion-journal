@@ -1,21 +1,28 @@
-MIT License
+Travel Companion Journal | 旅伴手帳
+PolyForm Noncommercial License 1.0.0
+SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 
-Copyright (c) 2026 TripNotes Community contributors
+Required Notice: Copyright (c) 2026 TripNotes Community contributors
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This version of the software and its accompanying documentation are
+licensed under the PolyForm Noncommercial License 1.0.0. The full terms
+at the following URL are incorporated by reference and govern this grant.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+https://polyformproject.org/licenses/noncommercial/1.0.0
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+For permitted purposes, including noncommercial use, you may use, modify
+and distribute the software in accordance with those terms. When sharing
+any part of the software, provide the license text or its URL and retain
+the Required Notice above. Commercial uses outside the permitted purposes
+require separate permission from the relevant rights holders.
+
+This notice does not revoke or restrict rights previously granted under
+the MIT License for commit d4a487c62fadb51ddc49bf157ed83f9f78f9a60f.
+Embedded illustrations, external services and linked materials are
+excluded from this grant.
+
+本版程式碼與隨附說明文件採用 PolyForm Noncommercial License 1.0.0，
+完整授權條款見上方網址。非商業用途可依條款免費使用、修改與分享。
+散布時請一併提供授權全文或網址，並保留上方的 Required Notice 聲明。
+超出條款允許範圍的商業用途須另行取得授權。舊版已授予的 MIT 權利不受影響。
+內嵌插畫、外部服務與連結內容不在本授權範圍內。
